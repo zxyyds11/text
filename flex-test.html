@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>布局</title>
+    <style>
+      .flex {
+        flex-basis: 1000px;
+        display: flex;
+        width: 90%;
+        height: 900px;
+        margin: 20px auto;
+      }
+      .flex1 {
+        flex: 1;
+        border: 1px solid black;
+        margin: 5px;
+        background-color: rgb(231, 229, 226);
+      }
+      .flex2 {
+        display: flex;
+        width: 100%;
+        flex: 8;
+        margin: 5px;
+        flex-direction: column;
+      }
+      .flex3 {
+        flex: 1;
+        border: 1px solid black;
+        margin: 0px;
+        background-color: rgb(231, 229, 226);
+      }
+      .flex4 {
+        flex: 3;
+        margin: 0px;
+        display: flex;
+        width: auto;
+      }
+      .flex5 {
+        flex: 5;
+        margin: 0px;
+        display: flex;
+        width: auto;
+        flex-direction: column;
+      }
+      .flex6 {
+        flex: 1;
+        display: flex;
+        width: auto;
+        flex-direction: column;
+      }
+      .flex7 {
+        flex: 1;
+        margin: 0px;
+        display: flex;
+        width: auto;
+      }
+      .flex8 {
+        flex: 1;
+        border: 1px solid black;
+        margin: 0px;
+        margin-bottom: 5px;
+        background-color: rgb(231, 229, 226);
+      }
+      .flex9 {
+        flex: 1;
+        border: 1px solid black;
+        margin: 0px;
+        background-color: rgb(231, 229, 226);
+      }
+      .flex10 {
+        flex: 1;
+        border: 1px solid black;
+        margin: 5px 0;
+        margin-right: 3px;
+        background-color: rgb(231, 229, 226);
+      }
+      .flex13 {
+        flex: 1;
+        border: 1px solid black;
+        background-color: rgb(231, 229, 226);
+        margin: 5px 0;
+      }
+      .flex11 {
+        flex: 1.5;
+        border: 1px solid black;
+        margin: 5px 0;
+        margin-left: 3px;
+        background-color: rgb(231, 229, 226);
+      }
+      .flex12 {
+        flex: 2;
+        border: 1px solid black;
+        margin: 0px;
+        margin-left: 3px;
+        background-color: rgb(231, 229, 226);
+      }
+    </style>
+  </head>
+  <body class="flex">
+    <div class="flex1"><p>1</p></div>
+    <div class="flex2">
+      <div class="flex3"><p>3</p></div>
+      <div class="flex4">
+        <div class="flex5">
+          <div class="flex7">
+            <div class="flex10"><p>10-1</p></div>
+            <div class="flex10"><p>10-2</p></div>
+            <div class="flex10"><p>10-3</p></div>
+            <div class="flex13"><p>13</p></div>
+          </div>
+          <div class="flex8"><p>8</p></div>
+          <div class="flex9"><p>9</p></div>
+        </div>
+        <div class="flex6">
+          <div class="flex11"><p>11</p></div>
+          <div class="flex12"><p>12</p></div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
