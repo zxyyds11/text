@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      .container {
+        max-width: 1000px;
+        height: 260px;
+        margin: 0 auto;
+        padding: 0px;
+        background-color: #8c93cf;
+        border: 1px solid #c52b2b;
+        border-radius: 50px;
+        display: block;
+      }
+      .content {
+        width: 100%;
+        height: 60px;
+        margin: 50px 0;
+        padding: 0px;
+        border: 1px solid #0e0d0d;
+        background-color: #6fb41f;
+        border-radius: 50px;
+      }
+      .content-1 {
+        width: 120%;
+        height: 60px;
+        margin: 0px 0;
+        padding: 0px;
+        border: 1px solid #0e0d0d;
+        background-color: #6fb41f;
+        border-radius: 50px;
+      }
+      .container2 {
+        max-width: 1000px;
+        height: 160px;
+        margin: 80px auto;
+        padding: 0px;
+        background-color: #8c93cf;
+        border: 1px solid #c52b2b;
+        border-radius: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .content2 {
+        width: 100%;
+        height: 60px;
+        margin: 0px 0px;
+        padding: 0px;
+        border: 1px solid #0e0d0d;
+        background-color: #6fb41f;
+        border-radius: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="content">
+        <p style="background-color: bisque; border-radius: 30px">
+          这里是内容:在display:block的模板中,子容器中默认显示100%占比,
+          即,子元素的width显示100%不需要说明。
+        </p>
+      </div>
+      <div class="content-1">
+        <p style="background-color: bisque; border-radius: 30px">
+          这里是内容:在display:block的模板中,子容器子元素width显示其他占比
+          才要说明。例如120%、90%。
+        </p>
+      </div>
+    </div>
+
+    <div class="container2">
+      <div class="content2">
+        <p style="background-color: bisque; border-radius: 30px; width: 100%">
+          这里是内容二:1.在display:flex弹性盒子属性中,
+          即使子元素的width设置成120%,也不会超过父级容器<br />
+          2.在子容器中需说明width的占比值,例如100%等,否则显示默认的占比值...
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
